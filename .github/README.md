@@ -184,6 +184,7 @@
 * [AWS Saliency Heatmap](https://community.aws/content/2g9iWpBegBjrzTcSWf3GmLdXHeT/llm-explainability), [Referred Paper](https://arxiv.org/pdf/2405.00208)
 * [Anthropic Circuit_Tracing](https://github.com/safety-research/circuit-tracer/blob/main/demos/circuit_tracing_tutorial.ipynb)
     - Circuit Tracing Tutorial: [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/safety-research/circuit-tracer/blob/main/demos/circuit_tracing_tutorial.ipynb)
+* [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 # Related Communities
 * [Interpretability, AI Safety & Explainability](https://www.alphaxiv.org/communities/interpretability-ai-safety-and-explainability)
